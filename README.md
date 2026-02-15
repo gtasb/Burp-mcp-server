@@ -52,14 +52,10 @@ Ensure that the following prerequisites are met before building and installing t
 
 ### Building the Extension
 
-1. **Clone the Repository**: Obtain the source code for the MCP Server Extension.
+1. **Clone the Repository**: Obtain the source code.
    ```
-   git clone https://github.com/PortSwigger/mcp-server.git
-   ```
-
-2. **Navigate to the Project Directory**: Move into the project's root directory.
-   ```
-   cd mcp-server
+   git clone https://github.com/<your-username>/<your-repo>.git
+   cd <your-repo>
    ```
 
 3. **Build the JAR File**: Use Gradle to build the extension.
